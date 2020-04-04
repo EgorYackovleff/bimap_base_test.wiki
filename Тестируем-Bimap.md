@@ -19,6 +19,7 @@
 
 
 
+
 ## Тест добавления и удаления элементов **по значению**:
 
 * ### Bimap на основе 2ух map:
@@ -33,3 +34,21 @@
 
 ### В сравнении:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1799101857&format=image)
+
+
+
+
+## Тест добавления элементов:
+
+* ### Bimap на основе 2ух map:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=2102775509&format=image)
+
+
+
+* ### Bimap на основе map и set:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=933829242&format=image)
+
+
+
+### В сравнении:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1718391173&format=image)
