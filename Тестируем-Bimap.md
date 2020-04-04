@@ -52,3 +52,21 @@
 
 ### В сравнении:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1718391173&format=image)
+
+
+
+
+## Тест проверка на наличие элемента:
+
+* ### Bimap на основе 2ух map:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=518237881&format=image)
+
+
+
+* ### Bimap на основе map и set:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=146256930&format=image)
+
+
+
+### В сравнении:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1421834080&format=image)
