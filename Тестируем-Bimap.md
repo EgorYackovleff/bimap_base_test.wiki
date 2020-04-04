@@ -1,0 +1,3 @@
+Ниже приведу тесты 2ух версий Bimap [исходники](https://docs.google.com/spreadsheets/d/1dwhN2GuPVTYkv78_kmdT5xfKGmz3SQ_qq7qnYY764z8/edit?usp=sharing):
+
+![test](<iframe width="473" height="296" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=703926191&amp;format=image"></iframe>)
