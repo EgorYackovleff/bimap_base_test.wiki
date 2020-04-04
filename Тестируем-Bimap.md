@@ -1,6 +1,6 @@
-**Bimap**- структура данных, на основе **map**, позволяющая получить ключ по значению, а не только значение по ключю
+### **Bimap**- структура данных, на основе **map**, позволяющая получить ключ по значению, а не только значение по ключю
 
-# Ниже приведу тесты 2ух версий Bimap [исходники](https://docs.google.com/spreadsheets/d/1dwhN2GuPVTYkv78_kmdT5xfKGmz3SQ_qq7qnYY764z8/edit?usp=sharing):
+## Ниже приведу тесты 2ух версий Bimap [исходники](https://docs.google.com/spreadsheets/d/1dwhN2GuPVTYkv78_kmdT5xfKGmz3SQ_qq7qnYY764z8/edit?usp=sharing):
 
 Тест добавления и удаления элементов:
 
