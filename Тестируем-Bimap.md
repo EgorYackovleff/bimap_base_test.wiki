@@ -56,7 +56,7 @@
 
 
 
-## Тест проверки на наличие элемента:
+## Тест проверки на наличие элемента по ключу:
 
 * ### Bimap на основе 2ух map:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=518237881&format=image)
@@ -70,3 +70,40 @@
 
 ### В сравнении:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1421834080&format=image)
+
+
+
+
+## Тест проверки на наличие элемента по значению:
+
+* ### Bimap на основе 2ух map:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1373685513&format=image)
+
+
+
+* ### Bimap на основе map и set:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1627642001&format=image)
+
+
+
+### В сравнении:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1216342908&format=image)
+
+
+
+
+
+## Тест проверки на наличие элемента по значению:
+
+* ### Bimap на основе 2ух map:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1373685513&format=image)
+
+
+
+* ### Bimap на основе map и set:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1627642001&format=image)
+
+
+
+### В сравнении:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1216342908&format=image)
