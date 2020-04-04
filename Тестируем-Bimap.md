@@ -2,7 +2,7 @@
 
 ### Ниже приведу тесты 2ух версий Bimap [исходники](https://docs.google.com/spreadsheets/d/1dwhN2GuPVTYkv78_kmdT5xfKGmz3SQ_qq7qnYY764z8/edit?usp=sharing):
 
-## Тест добавления и удаления элементов:
+## Тест добавления и удаления элементов **по ключу**:
 
 * ### Bimap на основе 2ух map:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=703926191&format=image)
@@ -16,3 +16,20 @@
 
 ### В сравнении:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=802484976&format=image)
+
+
+
+## Тест добавления и удаления элементов **по значению**:
+
+* ### Bimap на основе 2ух map:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1376617842&format=image)
+
+
+
+* ### Bimap на основе map и set:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1552891739&format=image)
+
+
+
+### В сравнении:
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=1799101857&format=image)
