@@ -56,7 +56,7 @@
 
 
 
-## Тест проверка на наличие элемента:
+## Тест проверки на наличие элемента:
 
 * ### Bimap на основе 2ух map:
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9oNXRUhAiuUemedH_ZGoDO464-tFTRWpP1jDs7zqALJ0tgehn3F4osjCLijzsY9nhbeI1Cl5LA06z/pubchart?oid=518237881&format=image)
